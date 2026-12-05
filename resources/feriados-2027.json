@@ -1,0 +1,170 @@
+[
+  {
+    "fecha": "2027-01-01",
+    "fecha_fin_exclusiva": "2027-01-02",
+    "dia_semana": "Viernes",
+    "nombre": "Año Nuevo",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-01-11",
+    "fecha_fin_exclusiva": "2027-01-12",
+    "dia_semana": "Lunes",
+    "nombre": "Día de Reyes",
+    "trasladado_de": "6 de enero",
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-01-18",
+    "fecha_fin_exclusiva": "2027-01-19",
+    "dia_semana": "Lunes",
+    "nombre": "Divina Pastora",
+    "trasladado_de": "14 de enero",
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-02-08",
+    "fecha_fin_exclusiva": "2027-02-09",
+    "dia_semana": "Lunes",
+    "nombre": "Carnaval",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-02-09",
+    "fecha_fin_exclusiva": "2027-02-10",
+    "dia_semana": "Martes",
+    "nombre": "Carnaval",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-03-19",
+    "fecha_fin_exclusiva": "2027-03-20",
+    "dia_semana": "Viernes",
+    "nombre": "Día de San José",
+    "trasladado_de": null,
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-03-25",
+    "fecha_fin_exclusiva": "2027-03-26",
+    "dia_semana": "Jueves",
+    "nombre": "Semana Santa (Jueves Santo)",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-03-26",
+    "fecha_fin_exclusiva": "2027-03-27",
+    "dia_semana": "Viernes",
+    "nombre": "Semana Santa (Viernes Santo)",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-04-19",
+    "fecha_fin_exclusiva": "2027-04-20",
+    "dia_semana": "Lunes",
+    "nombre": "Movimiento Precursor de la Independencia",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-05-10",
+    "fecha_fin_exclusiva": "2027-05-11",
+    "dia_semana": "Lunes",
+    "nombre": "Ascensión del Señor",
+    "trasladado_de": "6 de mayo",
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-05-31",
+    "fecha_fin_exclusiva": "2027-06-01",
+    "dia_semana": "Lunes",
+    "nombre": "Corpus Christi",
+    "trasladado_de": "27 de mayo",
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-06-24",
+    "fecha_fin_exclusiva": "2027-06-25",
+    "dia_semana": "Jueves",
+    "nombre": "Batalla de Carabobo",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-06-28",
+    "fecha_fin_exclusiva": "2027-06-29",
+    "dia_semana": "Lunes",
+    "nombre": "San Pedro y San Pablo",
+    "trasladado_de": "29 de junio",
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-07-05",
+    "fecha_fin_exclusiva": "2027-07-06",
+    "dia_semana": "Lunes",
+    "nombre": "Día de la Independencia",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-10-12",
+    "fecha_fin_exclusiva": "2027-10-13",
+    "dia_semana": "Martes",
+    "nombre": "Día de la Resistencia Indígena",
+    "trasladado_de": null,
+    "tipo": "Feriado nacional y bancario"
+  },
+  {
+    "fecha": "2027-10-25",
+    "fecha_fin_exclusiva": "2027-10-26",
+    "dia_semana": "Lunes",
+    "nombre": "Día del Dr. José Gregorio Hernández",
+    "trasladado_de": "26 de octubre",
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-11-01",
+    "fecha_fin_exclusiva": "2027-11-02",
+    "dia_semana": "Lunes",
+    "nombre": "Día de Todos los Santos",
+    "trasladado_de": null,
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-11-22",
+    "fecha_fin_exclusiva": "2027-11-23",
+    "dia_semana": "Lunes",
+    "nombre": "Virgen de Chiquinquirá",
+    "trasladado_de": "18 de noviembre",
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-12-13",
+    "fecha_fin_exclusiva": "2027-12-14",
+    "dia_semana": "Lunes",
+    "nombre": "Inmaculada Concepción",
+    "trasladado_de": "8 de diciembre",
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-12-24",
+    "fecha_fin_exclusiva": "2027-12-25",
+    "dia_semana": "Viernes",
+    "nombre": "Nochebuena",
+    "trasladado_de": null,
+    "tipo": "Feriado bancario"
+  },
+  {
+    "fecha": "2027-12-31",
+    "fecha_fin_exclusiva": "2028-01-01",
+    "dia_semana": "Viernes",
+    "nombre": "Fin de Año",
+    "trasladado_de": null,
+    "tipo": "Feriado bancario"
+  }
+]

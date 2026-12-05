@@ -1,0 +1,256 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feriados Bancarios Venezuela 2027//Antigravity Skill//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feriados Bancarios Venezuela 2027
+X-WR-TIMEZONE:America/Caracas
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-01-20270101@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Feriado Bancario: Año Nuevo
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-02-20270111@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Feriado Bancario: Día de Reyes
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027). Trasl
+ adado del 6 de enero.
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-03-20270118@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Feriado Bancario: Divina Pastora
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027). Trasl
+ adado del 14 de enero.
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-04-20270208@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Feriado Bancario: Carnaval
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-05-20270209@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Feriado Bancario: Carnaval
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-06-20270319@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Feriado Bancario: Día de San José
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-07-20270325@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Feriado Bancario: Semana Santa (Jueves Santo)
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-08-20270326@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Feriado Bancario: Semana Santa (Viernes Santo)
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-09-20270419@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Feriado Bancario: Movimiento Precursor de la Independencia
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-10-20270510@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Feriado Bancario: Ascensión del Señor
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027). Trasl
+ adado del 6 de mayo.
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-11-20270531@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Feriado Bancario: Corpus Christi
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027). Trasl
+ adado del 27 de mayo.
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-12-20270624@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Feriado Bancario: Batalla de Carabobo
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-13-20270628@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Feriado Bancario: San Pedro y San Pablo
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027). Trasl
+ adado del 29 de junio.
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-14-20270705@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Feriado Bancario: Día de la Independencia
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-15-20271012@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Feriado Bancario: Día de la Resistencia Indígena
+DESCRIPTION:Feriado nacional y bancario en Venezuela (Calendario Bancario 2
+ 027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-16-20271025@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Feriado Bancario: Día del Dr. José Gregorio Hernández
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027). Trasl
+ adado del 26 de octubre.
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-17-20271101@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Feriado Bancario: Día de Todos los Santos
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-18-20271122@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Feriado Bancario: Virgen de Chiquinquirá
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027). Trasl
+ adado del 18 de noviembre.
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-19-20271213@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Feriado Bancario: Inmaculada Concepción
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027). Trasl
+ adado del 8 de diciembre.
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-20-20271224@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Feriado Bancario: Nochebuena
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ve-feriado-bancario-2027-21-20271231@feriados-ve
+DTSTAMP:20261205T111638Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Feriado Bancario: Fin de Año
+DESCRIPTION:Feriado bancario en Venezuela (Calendario Bancario 2027).
+CATEGORIES:Feriados Bancarios,Venezuela
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
